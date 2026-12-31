@@ -1,70 +1,59 @@
-# Getting Started with Create React App
+# Taslent
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Website of the village of Taslent (Kabylie, Algeria), built with React (Create React App) and hosted on Netlify.
 
-## Available Scripts
+## Getting started
 
-In the project directory, you can run:
+Requires Node.js 18 or later.
 
-### `npm start`
+```bash
+npm install
+npm start
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The site opens at <http://localhost:3000>.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+| Command                 | Purpose                                                    |
+| ----------------------- | ---------------------------------------------------------- |
+| `npm start`             | Development server                                         |
+| `npm test`              | Tests in watch mode (`CI=true` to run once)                |
+| `npm run build`         | Production build in `build/`                               |
+| `npm run format`        | Format the source code with Prettier                       |
+| `npm run test:firebase` | Security tests, in the Firestore emulator (needs Java 11+) |
 
-### `npm test`
+## Project structure
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```text
+public/            HTML template (with the static copy of the contact form) and redirects
+src/
+  App.js           URLs of the site
+  pages/           One component per page
+  components/
+    layout/        Menu, footer and frame shared by all pages
+    common/        Banner, cards and slider reused across pages
+    home/ village/ localLife/ contact/   Sections specific to one page
+    news/          News published from the dashboard
+  admin/           Dashboard (/admin); sections.js lists what can be edited
+  hooks/           useContent: published content of a section, or the built-in one
+  services/        Firebase and ImageKit access
+  utils/           Small helpers
+  data/            Built-in content (texts, photo addresses, links)
+netlify/functions/ upload-auth: lets admins upload photos without exposing the ImageKit key
+firestore.rules    Who can read and publish the content
+tests/             Security tests of the rules and of the upload function
+```
 
-### `npm run build`
+## Dashboard
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Admins edit the news, gallery, projects, traditions, clubs, associations, links and banners at
+`/admin`, after signing in with Google. See [docs/dashboard-setup.md](docs/dashboard-setup.md).
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+To work on it locally, copy `.env.example` to `.env.local` and run `npx netlify dev`, which also
+serves the upload function.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Good to know
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- **Contact form:** Netlify Forms reads the static HTML at deploy time. When a field changes in
+  `src/components/contact/ContactForm.js`, make the same change in the hidden form of `public/index.html`.
+- **Photos** are hosted on ImageKit; the files in `src/data` only hold their addresses.
+- **Deployment:** Netlify publishes `main` and builds a preview for each pull request.

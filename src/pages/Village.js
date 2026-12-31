@@ -1,22 +1,20 @@
-import React from 'react'
-import HeroSection from '../components/HeroSection/HeroSection'
-import Mission from '../components/MissionSection/Mission'
-import Reglement from '../components/Reglement/Reglement'
-import Famille from '../components/Famille/Famille'
-import NosValeur from '../components/valeurSection/NosValeur'
-import Histoire from '../components/Histoire/Histoire'
+import React from 'react';
+import HeroSection from '../components/common/HeroSection';
+import Famille from '../components/village/Famille';
+import Histoire from '../components/village/Histoire';
+import Mission from '../components/village/Mission';
+import NosValeurs from '../components/village/NosValeurs';
+import Reglement from '../components/village/Reglement';
 
-const  Village = () => {
-  return (
-    <>
-    <HeroSection page="Village" cName="hero-mid" />
-    <NosValeur />
+const Village = () => (
+  <>
+    <HeroSection page="Village" size="hero-mid" />
+    <NosValeurs />
     <Mission />
     <Histoire />
     <Reglement />
     <Famille />
-    </>
-  )
-}
+  </>
+);
 
-export default Village
+export default Village;

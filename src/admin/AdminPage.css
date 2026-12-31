@@ -1,0 +1,174 @@
+.admin {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+  color: #222;
+  font-family: 'Manrope', sans-serif;
+}
+
+.admin-header,
+.admin-account,
+.admin-toolbar,
+.admin-item-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.admin-header {
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.admin button,
+.admin-upload {
+  padding: 0.5rem 0.9rem;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  background: #fff;
+  color: #222;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.admin button.admin-primary,
+.admin-tabs button[aria-current='true'] {
+  border-color: #01696d;
+  background: #01696d;
+  color: #fff;
+}
+
+.admin-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 1.5rem 0;
+}
+
+.admin-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 1rem 0;
+  background: #fff;
+}
+
+.admin-message {
+  padding: 0.8rem 1rem;
+  margin: 0.5rem 0 1rem;
+  border-radius: 6px;
+}
+
+.admin-success {
+  background: #e3f5e8;
+  color: #14532d;
+}
+
+.admin-error {
+  background: #fdeaea;
+  color: #8b1a1a;
+}
+
+.admin-items,
+.admin-images {
+  border: none;
+}
+
+.admin-items ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.admin-item {
+  padding: 0.8rem;
+  margin-bottom: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.admin-item-header img {
+  width: 64px;
+  height: 48px;
+  border-radius: 4px;
+}
+
+.admin-item-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-left: auto;
+}
+
+.admin-form {
+  display: grid;
+  gap: 1rem;
+  padding-top: 1rem;
+}
+
+.admin-form label:not(.admin-upload) {
+  display: grid;
+  gap: 0.3rem;
+  font-weight: 600;
+}
+
+.admin-form input:not([type='file']),
+.admin-form textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #999;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.admin-images legend {
+  font-weight: 600;
+}
+
+.admin-thumbnails {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0.5rem 0;
+}
+
+.admin-thumbnail {
+  position: relative;
+  width: 140px;
+  height: 100px;
+}
+
+.admin-thumbnail img {
+  border-radius: 6px;
+}
+
+.admin-thumbnail button {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  padding: 0.1rem 0.5rem;
+}
+
+.admin-upload {
+  display: inline-block;
+}
+
+/* Hidden visually only, so that it can still be reached with the keyboard. */
+.admin-upload input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.admin-upload:focus-within {
+  outline: 2px solid #01696d;
+  outline-offset: 2px;
+}

@@ -1,0 +1,46 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function hasVerifiedGoogleEmail() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.firebase.sign_in_provider == 'google.com';
+    }
+
+    function userEmail() {
+      return request.auth.token.email.lower();
+    }
+
+    function isAdmin() {
+      return hasVerifiedGoogleEmail()
+        && exists(/databases/$(database)/documents/admins/$(userEmail()));
+    }
+
+    // The list of admins is managed in the Firebase console only: one document per person,
+    // whose ID is the email in lower case. Users can check their own entry.
+    match /admins/{email} {
+      allow get: if hasVerifiedGoogleEmail() && userEmail() == email;
+    }
+
+    // Everybody reads the content, admins publish it.
+    match /content/{section} {
+      function isValid() {
+        let data = request.resource.data;
+        return section in ['news', 'gallery', 'projects', 'clubs', 'associations', 'traditions',
+                           'socialLinks', 'banners']
+          && data.keys().hasOnly(['items', 'version', 'updatedAt', 'updatedBy'])
+          && data.items is list
+          && data.items.size() <= 1000
+          && data.updatedAt == request.time
+          && data.updatedBy == userEmail();
+      }
+
+      allow get: if true;
+      allow create: if isAdmin() && isValid() && request.resource.data.version == 1;
+      // The version must follow the current one, so nobody overwrites changes they haven't seen.
+      allow update: if isAdmin() && isValid()
+        && request.resource.data.version == resource.data.version + 1;
+    }
+  }
+}

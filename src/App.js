@@ -1,39 +1,44 @@
+import { lazy, Suspense } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import './App.css';
-import Navbar from './components/Header/Navbar';
+import PublicLayout from './components/layout/PublicLayout';
 import Accueil from './pages/Accueil';
-import Acctualite from './pages/Acctualite';
+import Actualites from './pages/Actualites';
 import Clubs from './pages/Clubs';
-import Contracts from './pages/Contacts';
-import VieLocal from './pages/VieLocal';
-import Village from './pages/Village';
-import Footer from './components/Footer/Footer';
-import ButtonBackToTop from './components/ButtonBackToTop';
-import TermsOfService from './pages/TermsOfServices';
-import PrivacyPolicy from './pages/PrivacyPolicy';
+import Contact from './pages/Contact';
 import NotFound from './pages/NotFound';
-import ScrollManager from './components/ScrollManager';
+import PrivacyPolicy from './pages/PrivacyPolicy';
+import TermsOfService from './pages/TermsOfService';
+import VieLocale from './pages/VieLocale';
+import Village from './pages/Village';
 
+// Loaded on demand: visitors never download the dashboard.
+const AdminPage = lazy(() => import('./admin/AdminPage'));
+
+/** Declares every URL of the site. Published URLs must not change: people have bookmarked them. */
 function App() {
   return (
-    <div className='App'>
-      <ScrollManager />
-      <Navbar />
-      
-        <Routes>
-          <Route path='/' element={<Accueil />} />
-          <Route path='/acctualite' element={<Acctualite />} />
-          <Route path='/clubs' element={<Clubs />} />
-          <Route path='/contact' element={<Contracts />} />
-          <Route path='/vielocale' element={<VieLocal />} />
-          <Route path='/village' element={<Village />} />
-          <Route path='/term' element={<TermsOfService />} />
-          <Route path='/privacy' element={<PrivacyPolicy />} />
-          <Route path='*' element={<NotFound />} />
-        </Routes>
-        <ButtonBackToTop />
-     <Footer />
-    </div>
+    <Routes>
+      <Route
+        path="/admin"
+        element={
+          <Suspense fallback={null}>
+            <AdminPage />
+          </Suspense>
+        }
+      />
+      <Route element={<PublicLayout />}>
+        <Route path="/" element={<Accueil />} />
+        <Route path="/village" element={<Village />} />
+        <Route path="/vielocale" element={<VieLocale />} />
+        <Route path="/clubs" element={<Clubs />} />
+        <Route path="/acctualite" element={<Actualites />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/term" element={<TermsOfService />} />
+        <Route path="/privacy" element={<PrivacyPolicy />} />
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
   );
 }
 
