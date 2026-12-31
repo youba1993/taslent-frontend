@@ -14,7 +14,7 @@ const Description = () => {
                     <h2>Taslent et ses Ruelles</h2>
                     <p>Taslent est un village situé sur le versant sud-est du Mont Jurjura
                         en Kabylie, dans l'Atlas Tellien au nord de l'Algérie.
-                        Il se situe à 870 métres d'altitude.
+                        Il se situe à 870 mètres d'altitude.
                         Taslent est le centre du groupe de villages  qui forment la Région Illulen.
                         Taslent est dans la commune de Ighram.  Le chef lieu régional est Akbou,
                         qui se situe dans la vallée de la Soummam dans la wilaya de Béjaia / Vgaith.

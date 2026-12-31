@@ -21,8 +21,8 @@ test.each([
   ['/clubs', 'Associations'],
   ['/acctualite', /Pour découvrir nos dernières actualités/],
   ['/contact', 'Envoyez-nous vos messages'],
-  ['/term', /Terms of Service for/],
-  ['/privacy', /Privacy Policy for/],
+  ['/term', /Conditions d'utilisation de/],
+  ['/privacy', /Politique de confidentialité de/],
   ['/inconnue', 'Page introuvable'],
 ])('%s renders its page', (path, text) => {
   renderAt(path);
