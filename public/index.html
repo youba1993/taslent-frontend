@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -28,6 +28,16 @@
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
     
+    <!-- Static copy of the React contact form, so that Netlify detects it at deploy time. -->
+    <form name="contact" method="POST" data-netlify="true" hidden>
+      <input type="text" name="nom" />
+      <input type="text" name="prenom" />
+      <input type="email" name="email" />
+      <input type="tel" name="tel" />
+      <input type="text" name="sujet" />
+      <textarea name="message"></textarea>
+    </form>
+
     <div id="root"></div>
     <!--
       This HTML file is a template.

@@ -2,7 +2,7 @@ import React from 'react'
 import HeroSection from '../components/HeroSection/HeroSection'
 import Mission from '../components/MissionSection/Mission'
 import Reglement from '../components/Reglement/Reglement'
-import Famille from '../components/Famille /Famille'
+import Famille from '../components/Famille/Famille'
 import NosValeur from '../components/valeurSection/NosValeur'
 import Histoire from '../components/Histoire/Histoire'
 

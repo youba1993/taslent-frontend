@@ -21,7 +21,7 @@ const Reglement = () => {
                 </Collapsible>
 
                 <Collapsible title="CHAPITRE 2 : OBJECTIFS ET MISSIONS">
-                    <h5>Article-6: </h5><p> "The objectives of the committee are the search for solutions to the problems relating to the development of the village to improve the living environment.",</p>
+                    <h5>Article-6: </h5><p> Les objectifs du comité sont la recherche de solutions aux problèmes liés au développement du village afin d'améliorer le cadre de vie.</p>
                     <ul>
                         <li>Entraide (solidarité)</li>
                         <li>A l'écoute des besoins des villageois</li>
@@ -75,7 +75,7 @@ const Reglement = () => {
                     </ol>
 
                     <h5>Article-13: </h5><p>Seule la personne à jour de ses cotisations bénéficiera des pierres tombales, sables, blocs de béton ainsi que des biens du village.</p>
-                    <h5>Article-14: </h5><p>The L'association dispose d'un compte bancaire. Tout déboursement de fonds doit être payé par chèque signé conjointement par le trésorier et le président. has a bank account. Any disbursement of funds must be paid by check signed jointly by the treasurer and the president.</p>
+                    <h5>Article-14: </h5><p>L'association dispose d'un compte bancaire. Tout déboursement de fonds doit être payé par chèque signé conjointement par le trésorier et le président.</p>
                     <h5>Article-15: </h5><p>Les comptes de l'association doivent être présentés sous la forme d'un état comprenant deux parties :</p>
                     <ul>
                         <li>Volet ressources : elles doivent être justifiées au moyen d'un récépissé refusé à chaque entrée de fonds.</li>

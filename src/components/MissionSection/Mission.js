@@ -12,7 +12,7 @@ function Mission() {
                 <ul>
                     <li>Promouvoir un sentiment d’appartenance et de convivialité parmi les membres de la communauté.</li>
                     <li>Favoriser un environnement de respect, d’empathie et de compréhension.</li>
-                    <li>Encourage la collaboration et la coopération vers des objectifs partagés.</li>
+                    <li>Encourager la collaboration et la coopération vers des objectifs partagés.</li>
                     <li>Célébrer la diversité et promouvoir les échanges culturels.</li>
                     <li>Soutenir le bien-être et le développement de tous les membres de la communauté.</li>
                 </ul>

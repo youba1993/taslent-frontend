@@ -17,7 +17,7 @@ export const pcards = [
             { url: "https://ik.imagekit.io/nvnw6o7ew/Taslent/projects/Projets/manage-3_QzeH5YRgN.jpg?updatedAt=1697668958902"},
             { url: "https://ik.imagekit.io/nvnw6o7ew/Taslent/projects/Projets/manage-2_uFUwfDKyHy.jpg?updatedAt=1697668958884"},
         ],
-        heading: "Air de jeux",
+        heading: "Aire de jeux",
         text: "Réaménagement de l'aire de jeux du village.",
     },
     {

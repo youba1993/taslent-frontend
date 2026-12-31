@@ -11,10 +11,13 @@ import Footer from './components/Footer/Footer';
 import ButtonBackToTop from './components/ButtonBackToTop';
 import TermsOfService from './pages/TermsOfServices';
 import PrivacyPolicy from './pages/PrivacyPolicy';
+import NotFound from './pages/NotFound';
+import ScrollManager from './components/ScrollManager';
 
 function App() {
   return (
     <div className='App'>
+      <ScrollManager />
       <Navbar />
       
         <Routes>
@@ -26,6 +29,7 @@ function App() {
           <Route path='/village' element={<Village />} />
           <Route path='/term' element={<TermsOfService />} />
           <Route path='/privacy' element={<PrivacyPolicy />} />
+          <Route path='*' element={<NotFound />} />
         </Routes>
         <ButtonBackToTop />
      <Footer />

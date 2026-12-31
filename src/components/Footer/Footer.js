@@ -1,4 +1,6 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
+import { socialMediaLinks } from '../../data/navLinks';
 import "./footer.css";
 const Footer = () => {
   return (
@@ -8,46 +10,40 @@ const Footer = () => {
                 <h1>ⵜⴰⵙⵍⴻⵏⵜ</h1>
             </div>
             <div>
-                <a href='/'>
+                <a href={socialMediaLinks[0].url} target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                     <i className='fa-brands fa-facebook-square'></i>
-                </a>
-                <a href='/'>
-                    <i className='fa-brands fa-instagram-square'></i>
-                </a>
-                <a href='/'>
-                    <i className='fa-brands fa-twitter-square'></i>
                 </a>
             </div>
         </div>
         <div className='bottom'> 
             <div>
                 <h4>Village</h4>
-                <a href='/village#presentation-section'>Présentation</a>
-                <a href='/village#reglement-general'>règlement général</a>
-                <a href='/village#famille-village'>Familles</a>
+                <Link to='/village#presentation-section'>Présentation</Link>
+                <Link to='/village#reglement-general'>règlement général</Link>
+                <Link to='/village#famille-village'>Familles</Link>
                
             </div>
 
             <div>
                 <h4>Vie Locale</h4>
-                <a href='/vielocale#Assemblees'>Assemblées</a>
-                <a href='/vielocale#Projetsv'>Projets</a>
-                <a href='/village#Traditionsv'>Traditions</a>
+                <Link to='/vielocale#Assemblees'>Assemblées</Link>
+                <Link to='/vielocale#Projetsv'>Projets</Link>
+                <Link to='/vielocale#Traditionsv'>Traditions</Link>
             </div>
 
             <div>
                 <h4>Actualités</h4>
-                <a href='/acctualite'>Magazine</a>
-                <a href='/acctualite'>Culture & Environnement</a>
-                <a href='/acctualite'>Sports</a>
+                <Link to='/acctualite'>Magazine</Link>
+                <Link to='/acctualite'>Culture & Environnement</Link>
+                <Link to='/acctualite'>Sports</Link>
             </div>
 
             <div>
                 <h4>Autres</h4>
-                <a href='/clubs'>Clubs</a>
-                <a href='/contact'>Contacts</a>
-                <a href='/term'>Terms of Service</a>
-                <a href='/privacy'>Privacy Policy</a>
+                <Link to='/clubs'>Clubs</Link>
+                <Link to='/contact'>Contacts</Link>
+                <Link to='/term'>Terms of Service</Link>
+                <Link to='/privacy'>Privacy Policy</Link>
             </div>
         </div>
     </footer>

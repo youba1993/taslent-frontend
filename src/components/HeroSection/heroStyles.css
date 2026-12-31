@@ -34,6 +34,7 @@ img {
 }
 
 .hero-text .show {
+    display: inline-block;
     text-decoration: none;
     background: #fff;
     padding: 1rem 2rem;
@@ -72,7 +73,7 @@ img {
     border-right: 50px solid transparent;
 }
 
-.show:hover {
+.hero-text .show:hover {
     background-color: #01959a;
     color: #fff;
 }
@@ -80,6 +81,7 @@ img {
 @media screen and (max-width: 555px) {
     .hero-text h1 {
         padding: 10px 20px;
+        font-size: 2.6rem;
     }
 
     .hero-text p {

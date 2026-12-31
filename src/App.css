@@ -11,6 +11,19 @@
   font-family: 'Manrope', sans-serif;
 }
 
+/* Keeps linked sections clear of the fixed navbar */
+[id] {
+  scroll-margin-top: 120px;
+}
+
+.not-found {
+  padding: 12rem 2rem 6rem;
+}
+
+.not-found p {
+  padding: 1rem 0 2rem;
+}
+
 .privacy-container {
   margin: 4rem 6rem;
   padding-top: 5rem ;

@@ -11,7 +11,7 @@ const Clubs = () => {
         <h1>Clubs</h1>
         <div className='projectcard'>
           {clcards.map((card, index) =>
-            <ProjectCard key={index} image={card.image} heading={card.heading} text={card.text}  />
+            <ProjectCard key={index} image={card.image} heading={card.heading} text={card.text} link={card.link} />
           )}
 
         </div>
@@ -20,7 +20,7 @@ const Clubs = () => {
         <h1>Associations</h1>
         <div className='projectcard'>
           {ascards.map((card, index) =>
-            <ProjectCard key={index} image={card.image} heading={card.heading} text={card.text}
+            <ProjectCard key={index} image={card.image} heading={card.heading} text={card.text} link={card.link}
             />)}
 
         </div>

@@ -53,7 +53,7 @@ export const clcards = [
             { url: "https://ik.imagekit.io/nvnw6o7ew/Taslent/Clubs/meeting_big_v9HvfeHA2.jpg?updatedAt=1697704373026" },
         ],
         heading: "Le Club Scientifique Phare du Savoir",
-        link: "www.taslent.com",
+        link: "https://www.taslent.com",
         text: ""
     },
     {

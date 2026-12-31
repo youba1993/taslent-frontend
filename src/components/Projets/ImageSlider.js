@@ -8,7 +8,16 @@ const slideStyles = {
   backgroundPosition: "center",
 };
 
+const buttonReset = {
+  background: "none",
+  border: "none",
+  padding: 0,
+  lineHeight: 1,
+  textShadow: "0 0 4px rgba(0, 0, 0, 0.7)",
+};
+
 const rightArrowStyles = {
+  ...buttonReset,
   position: "absolute",
   top: "50%",
   transform: "translate(0, -50%)",
@@ -20,6 +29,7 @@ const rightArrowStyles = {
 };
 
 const leftArrowStyles = {
+  ...buttonReset,
   position: "absolute",
   top: "50%",
   transform: "translate(0, -50%)",
@@ -36,17 +46,23 @@ const sliderStyles = {
 };
 
 const dotsContainerStyles = {
+  position: "absolute",
+  bottom: "8px",
+  left: 0,
+  right: 0,
   display: "flex",
   justifyContent: "center",
 };
 
 const dotStyle = {
+  ...buttonReset,
+  color: "#fff",
   margin: "0 3px",
   cursor: "pointer",
   fontSize: "20px",
 };
 
-const ImageSlider = ({ slides }) => {
+const ImageSlider = ({ slides, label }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const goToPrevious = () => {
     const isFirstSlide = currentIndex === 0;
@@ -63,31 +79,36 @@ const ImageSlider = ({ slides }) => {
   };
   const slideStylesWidthBackground = {
     ...slideStyles,
-    backgroundImage: `url(${slides[currentIndex].url})`,
+    backgroundImage: `url("${slides[currentIndex].url}")`,
   };
 
   return (
     <div style={sliderStyles}>
-      <div>
-        <div onClick={goToPrevious} style={leftArrowStyles}>
-          ❰
-        </div>
-        <div onClick={goToNext} style={rightArrowStyles}>
-          ❱
-        </div>
-      </div>
-      <div style={slideStylesWidthBackground}></div>
-      <div style={dotsContainerStyles}>
-        {slides.map((slide, slideIndex) => (
-          <div
-            style={dotStyle}
-            key={slideIndex}
-            onClick={() => goToSlide(slideIndex)}
-          >
-            ●
+      <div role="img" aria-label={label} style={slideStylesWidthBackground}></div>
+      {slides.length > 1 && (
+        <>
+          <button type="button" aria-label="Image précédente" onClick={goToPrevious} style={leftArrowStyles}>
+            ❰
+          </button>
+          <button type="button" aria-label="Image suivante" onClick={goToNext} style={rightArrowStyles}>
+            ❱
+          </button>
+          <div style={dotsContainerStyles}>
+            {slides.map((slide, slideIndex) => (
+              <button
+                type="button"
+                aria-label={`Image ${slideIndex + 1}`}
+                aria-current={slideIndex === currentIndex}
+                style={{ ...dotStyle, opacity: slideIndex === currentIndex ? 1 : 0.6 }}
+                key={slideIndex}
+                onClick={() => goToSlide(slideIndex)}
+              >
+                ●
+              </button>
+            ))}
           </div>
-        ))}
-      </div>
+        </>
+      )}
     </div>
   );
 };
