@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=Bungee+Spice&family=Manrope:wght@400;500;600;700;800&display=swap');
-@import "~react-image-gallery/styles/css/image-gallery.css";
 * {
   margin: 0;
   padding: 0;
@@ -26,32 +25,30 @@
 
 .privacy-container {
   margin: 4rem 6rem;
-  padding-top: 5rem ;
+  padding-top: 5rem;
   text-align: start;
- 
 }
 
-.privacy-container h2{
+.privacy-container h2 {
   padding-bottom: 2rem;
 }
 
-.acctualite   {
-    margin: 4rem 6rem;
-    padding-top: 2rem;
+.acctualite {
+  margin: 4rem 6rem;
+  padding-top: 2rem;
 }
-.acctualite h2{
+.acctualite h2 {
   padding-bottom: 2rem;
 }
 .acctualite li {
-  padding: .4rem;
+  padding: 0.4rem;
   list-style-type: none;
 }
 
-
 @media screen and (max-width: 850px) {
   .acctualite {
-      margin: 4rem 2rem;
-      padding-top: 1rem;
+    margin: 4rem 2rem;
+    padding-top: 1rem;
   }
 
   .privacy-container {
@@ -59,7 +56,15 @@
   }
 }
 
-
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 5px;
+  border: none;
+  border-radius: 50%;
+  background-color: #01959a;
+}
 
 /* css pour donation button  */
 /* .ribbon {

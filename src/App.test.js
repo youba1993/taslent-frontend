@@ -6,7 +6,7 @@ const renderAt = (path) =>
   render(
     <MemoryRouter initialEntries={[path]}>
       <App />
-    </MemoryRouter>
+    </MemoryRouter>,
   );
 
 beforeEach(() => {
@@ -31,7 +31,9 @@ test.each([
 
 test('footer links to sections that exist on their page', () => {
   const { container, unmount } = renderAt('/');
-  const targets = [...container.querySelectorAll('footer a[href*="#"]')].map((a) => a.getAttribute('href'));
+  const targets = [...container.querySelectorAll('footer a[href*="#"]')].map((a) =>
+    a.getAttribute('href'),
+  );
   unmount();
   expect(targets).toHaveLength(6);
   targets.forEach((href) => {

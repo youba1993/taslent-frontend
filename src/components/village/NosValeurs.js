@@ -1,0 +1,26 @@
+import React from 'react';
+import './NosValeurs.css';
+import { villageValues } from '../../data/villageValues';
+
+/** Values of the village, each illustrated by a quote. */
+function NosValeurs() {
+  return (
+    <div className="valeur">
+      <h1>Nos Valeurs</h1>
+      <div className="valeurcard">
+        {villageValues.map((valeur, index) => (
+          <div key={index} className="va-card">
+            <div className="valeur-image">
+              <img alt="valeur" src={valeur.image} />
+            </div>
+            <h4>{valeur.title}</h4>
+            <p>"{valeur.quote}"</p>
+            <h6>---{valeur.person}</h6>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export default NosValeurs;

@@ -1,0 +1,75 @@
+// Photos of the news page gallery.
+export const gallery = [
+  {
+    image: 'https://ik.imagekit.io/nvnw6o7ew/Taslent/carroussel4_op0MopeC-?updatedAt=1679202993528',
+  },
+  {
+    image: 'https://ik.imagekit.io/nvnw6o7ew/Taslent/river_tpIblbUVx?updatedAt=1679203922343',
+  },
+  {
+    image: 'https://ik.imagekit.io/nvnw6o7ew/Taslent/carrousel6_IfcGAY-Yr?updatedAt=1679203036366',
+  },
+  {
+    image: 'https://ik.imagekit.io/nvnw6o7ew/Taslent/Carrousel2_VCB1aYmw0?updatedAt=1679112586801',
+  },
+  {
+    image:
+      'https://ik.imagekit.io/nvnw6o7ew/Taslent/culture4_E4VykRfsw.jpg?updatedAt=1697697974491',
+  },
+  {
+    image:
+      'https://ik.imagekit.io/nvnw6o7ew/Taslent/Clubs/le_matin_grande_Q3wIv6TDQc.jpg?updatedAt=1697704338172',
+  },
+  {
+    image:
+      'https://ik.imagekit.io/nvnw6o7ew/Taslent/Clubs/la_depeche_grande2_rM6Gt6HqX.jpg?updatedAt=1697704394778',
+  },
+  {
+    image:
+      'https://ik.imagekit.io/nvnw6o7ew/Taslent/Clubs/clubfoot2_F5Sklsfex.jpg?updatedAt=1697701111856',
+  },
+  {
+    image:
+      'https://ik.imagekit.io/nvnw6o7ew/Taslent/Clubs/movein_big_0U4_s5XiPq.jpg?updatedAt=1697704386957',
+  },
+  {
+    image:
+      'https://ik.imagekit.io/nvnw6o7ew/Taslent/Clubs/jst2_xmlk8i7sO0.jpg?updatedAt=1697701112425',
+  },
+  {
+    image:
+      'https://ik.imagekit.io/nvnw6o7ew/Taslent/Traditions/iwajivan%206_EIi5Ymjyt.jpg?updatedAt=1697690022946',
+  },
+  {
+    image:
+      'https://ik.imagekit.io/nvnw6o7ew/Taslent/Traditions/iwajivan2_uDttw0hdS.jpg?updatedAt=1697690021624',
+  },
+  {
+    image:
+      'https://ik.imagekit.io/nvnw6o7ew/Taslent/projects/assemble_QpsGTTnbV.jpg?updatedAt=1697526494595',
+  },
+  {
+    image:
+      'https://ik.imagekit.io/nvnw6o7ew/Taslent/projects/Projets/extension-centre_zAJFE5b88.jpg?updatedAt=1697668958478',
+  },
+  {
+    image:
+      'https://ik.imagekit.io/nvnw6o7ew/Taslent/projects/Assembly/assemble-4_KZ6fKzNLl.jpg?updatedAt=1697664663668',
+  },
+  {
+    image:
+      'https://ik.imagekit.io/nvnw6o7ew/Taslent/projects/Assembly/(assembly1970)adjournment_big_N2xOahHmni.gif?updatedAt=1697659982422',
+  },
+  {
+    image:
+      'https://ik.imagekit.io/nvnw6o7ew/Taslent/projects/Assembly/(assembly1970)dues_big_2B6WCWrz9J.gif?updatedAt=1697659980959',
+  },
+  {
+    image:
+      'https://ik.imagekit.io/nvnw6o7ew/Taslent/projects/Assembly/(assembly2000)session1_big_OaUxMwAoj.gif?updatedAt=1697659980340',
+  },
+  {
+    image:
+      'https://ik.imagekit.io/nvnw6o7ew/Taslent/projects/Assembly/(assembly1970)session_big_LeUDJ9neG.gif?updatedAt=1697659979000',
+  },
+];
