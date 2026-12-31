@@ -1,9 +1,16 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { socialLinks } from '../../data/socialLinks';
+import { useContent } from '../../hooks/useContent';
+import { iconForLink } from '../../utils/links';
 import './Footer.css';
+const FACEBOOK_ICON = iconForLink('https://www.facebook.com');
+
 /** Site footer. Links with a #hash open the matching section of the page. */
 const Footer = () => {
+  const facebookPage = useContent('socialLinks').find(
+    (link) => iconForLink(link.url) === FACEBOOK_ICON,
+  );
+
   return (
     <footer className="footer">
       <div className="top">
@@ -11,14 +18,16 @@ const Footer = () => {
           <h1>ⵜⴰⵙⵍⴻⵏⵜ</h1>
         </div>
         <div>
-          <a
-            href={socialLinks[0].url}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Facebook"
-          >
-            <i className="fa-brands fa-facebook-square"></i>
-          </a>
+          {facebookPage && (
+            <a
+              href={facebookPage.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+            >
+              <i className={FACEBOOK_ICON}></i>
+            </a>
+          )}
         </div>
       </div>
       <div className="bottom">

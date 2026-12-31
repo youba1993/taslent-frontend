@@ -1,14 +1,17 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import './HeroSection.css';
-import { banners } from '../../data/banners';
+import { banners as defaultBanners } from '../../data/banners';
+import { useContent } from '../../hooks/useContent';
 
 /**
  * Banner at the top of a page.
- * `page` selects the entry of data/banners.js; `size` is "hero" (home page) or "hero-mid".
+ * `page` identifies the banner (see data/banners.js); `size` is "hero" (home page) or "hero-mid".
  */
 const HeroSection = ({ page, size }) => {
-  const banner = banners.find((item) => item.page === page);
+  const published = useContent('banners').find((item) => item.page === page);
+  // The dashboard edits the texts and the photo; the button stays as defined in the code.
+  const banner = { ...defaultBanners.find((item) => item.page === page), ...published };
 
   return (
     <div className={size}>

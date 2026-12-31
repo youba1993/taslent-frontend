@@ -6,6 +6,7 @@
     "@testing-library/jest-dom": "^5.17.0",
     "@testing-library/react": "^13.4.0",
     "@testing-library/user-event": "^13.5.0",
+    "firebase": "^12.19.0",
     "react": "^18.2.0",
     "react-collapsed": "^4.1.0",
     "react-dom": "^18.2.0",
@@ -17,7 +18,8 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "format": "prettier --write \"src/**/*.{js,css}\""
+    "format": "prettier --write \"src/**/*.{js,css}\" \"netlify/**/*.js\" \"tests/**/*.js\"",
+    "test:firebase": "npx --yes firebase-tools@14 emulators:exec --only firestore --project demo-taslent \"node --test tests/firebase.test.js\""
   },
   "eslintConfig": {
     "extends": [

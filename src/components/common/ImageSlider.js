@@ -64,7 +64,9 @@ const dotStyle = {
 
 /** Photo slider with arrows and dots. The controls are hidden when there is a single photo. */
 const ImageSlider = ({ images, label }) => {
-  const [currentIndex, setCurrentIndex] = useState(0);
+  const [selectedIndex, setCurrentIndex] = useState(0);
+  // The list can become shorter when newer content is loaded.
+  const currentIndex = Math.min(selectedIndex, images.length - 1);
   const goToPrevious = () => {
     const isFirstSlide = currentIndex === 0;
     const newIndex = isFirstSlide ? images.length - 1 : currentIndex - 1;
