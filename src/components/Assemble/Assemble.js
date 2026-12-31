@@ -14,9 +14,9 @@ function Assemble() {
                         Taslent a toujours démocratiquement élu ses responsables aux postes de membres du Conseil du Village pour former son Assemblée des Sages.
                         La nomination d'un candidat est faite par l'Assemblée ou par le reste des citoyens.
                         Elle est sanctionnée par un vote de non-opposition.
-                        L'Assemblée se réunit selon les cas, régulierement une fois par mois, ou une fois tous les trois mois.
+                        L'Assemblée se réunit selon les cas, régulièrement une fois par mois, ou une fois tous les trois mois.
                         Elle peut se réunir en session extraordinaire à tout moment si nécessaire.
-                        Tous les adolécents du village sont tenus d'y assister aux réunions de l'Assemblée et prendre part dans les projets du village.
+                        Tous les adolescents du village sont tenus d'y assister aux réunions de l'Assemblée et prendre part dans les projets du village.
                     </p>
                 </div>
                 <div className='assemble-image'>
@@ -30,9 +30,9 @@ function Assemble() {
             <div className='second-assemble'>
                 <div className='text-assemble'>
                     <h2>L'Assemblée des Années 2000</h2>
-                    <p>Les sujets abordés lors de l'une des sessions de l'Assemblée relévent de l'intéret du village et de sa petite communauté.
-                        Il y a la route à reparer, la fontaine à nettoyer, le cimetiére à aménager, un enterrement à officier, le volontariat à encadrer, la féte du Saint du Village Athman à préparer, les projets n'en manquent pas. Ils se créent et se renouvellent.
-                        Tout derniérement, l'Assemblée est venue en aide aux jeunes du village en leur attribuant un local pour y démarrer leur projet de Bibliothèque.
+                    <p>Les sujets abordés lors de l'une des sessions de l'Assemblée relèvent de l'intérêt du village et de sa petite communauté.
+                        Il y a la route à réparer, la fontaine à nettoyer, le cimetière à aménager, un enterrement à officier, le volontariat à encadrer, la fête du Saint du Village Athman à préparer, les projets n'en manquent pas. Ils se créent et se renouvellent.
+                        Tout dernièrement, l'Assemblée est venue en aide aux jeunes du village en leur attribuant un local pour y démarrer leur projet de Bibliothèque.
                         Un Grand Merci de la part des jeunes pour cette aide inestimable !
                     </p>
                 </div>
@@ -51,7 +51,7 @@ function Assemble() {
                         Chaque réunion est une opportunité pour la communauté de discuter des enjeux actuels et des projets en cours.
                         Des sujets variés sont abordés, allant de l'entretien des infrastructures au soutien des initiatives des jeunes. 
                         Tout comme dans les années passées, l'engagement des adolescents reste essentiel, les encourageant à participer activement aux réunions et à contribuer au façonnement de l'avenir du village. 
-                        Ces assemblées reflètent la vitalité et l'unité de Taslent, où les décisions collectives continuent d'inspirer et de guider la communauté vers un avenir prometteur."
+                        Ces assemblées reflètent la vitalité et l'unité de Taslent, où les décisions collectives continuent d'inspirer et de guider la communauté vers un avenir prometteur.
 
                     </p>
                 </div>

@@ -3,7 +3,7 @@
 export const ourValues = [
     {
         title: "le Respect",
-        quote: "Traitez les gens comme vous voulez être traité. Parlez aux gens comme vous voulez qu’on vous parle. Le respect se gagne, il ne se donne.",
+        quote: "Traitez les gens comme vous voulez être traité. Parlez aux gens comme vous voulez qu’on vous parle. Le respect se gagne, il ne se donne pas.",
         person: "Hussein Nishah",
         image: "https://ik.imagekit.io/nvnw6o7ew/Taslent/handshake_UVEuYzlzW.jpg?updatedAt=1697615004633"
 

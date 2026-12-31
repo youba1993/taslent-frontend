@@ -29,14 +29,14 @@ const Description = () => {
             {/* Second Descrition */}
             <div className='second-description'>
                 <div className='text-description'>
-                    <h2>Lorsque la brume rampe sur les cîmes ...</h2>
+                    <h2>Lorsque la brume rampe sur les cimes ...</h2>
                     <p>... et que Lakhrif, la saison des figues fraîches, tire vers sa fin,
                         alors les gros nuages commencent à recouvrir les montagnes et la brume à ramper dans les canyons, dans la vallée, et sur les collines.
                         La saison des feuilles mortes arrive chez nous ...
                         L'automne est bien là
                         ... la saison des labours et des travaux champêtres nous arrive avec la fraîcheur de la terre humide et les feuilles voltigeant au vent du nord .
                         De nouvelles touffes d'herbe tendre font leur apparition ça et là le long des haies et en bordure des champs.
-                        Des paquerêttes timides épanouissent leurs pétales au soleil doux d'octobre.
+                        Des pâquerettes timides épanouissent leurs pétales au soleil doux d'octobre.
                     </p>
                 </div>
                 <div className='description-image'>

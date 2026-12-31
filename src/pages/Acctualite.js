@@ -17,7 +17,7 @@ const Acctualite = () => {
       {socialMediaLinks.map((link, index) => (
         <li key={index} className="social-link-item">
           <a href={link.url} target="_blank" rel="noopener noreferrer">
-          <i class={link.icon}>{link.name}</i>
+          <i className={link.icon}>{link.name}</i>
           </a>
         </li>
       ))}

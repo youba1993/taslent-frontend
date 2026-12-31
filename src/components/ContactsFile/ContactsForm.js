@@ -1,45 +1,48 @@
 import React, { useState } from 'react'
 import './contactsform.css';
 
+// Netlify detects forms in the static HTML only: keep these field names in sync
+// with the hidden "contact" form in public/index.html.
 const ContactsForm = () => {
+  const [status, setStatus] = useState("idle");
 
-  const [nom, setNom] = useState("");
-  const [prenom, setPrenom] = useState("");
-  const [email, setEmail] = useState("");
-  const [message, setMessage] = useState("");
-  const [tel, setTel] = useState("");
-  const [subject, setSubject] = useState("");
-
-  function encode(data) {
-    return Object.keys(data)
-      .map(
-        (key) => encodeURIComponent(key) + "=" + encodeURIComponent(data[key])
-      )
-      .join("&");
-  }
-
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault();
-    fetch("/", {
-      method: "POST",
-      headers: { "Content-Type": "application/x-www-form-urlencoded" },
-      body: encode({ "form-name": "contact", nom, prenom, email, tel, subject, message }),
-    })
-      .then(() => alert("Message sent!"))
-      .catch((error) => alert(error));
+    const form = e.currentTarget;
+    setStatus("sending");
+    try {
+      const response = await fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(new FormData(form)).toString(),
+      });
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status}`);
+      }
+      form.reset();
+      setStatus("sent");
+    } catch (error) {
+      console.error(error);
+      setStatus("error");
+    }
   }
+
   return (
     <div className='form-container'>
-      <h1>Envoyer nous vos messages</h1>
-      <form id="contact" name="contact" method="POST" data-netlify="true" onSubmit={() => handleSubmit()}>
+      <h1>Envoyez-nous vos messages</h1>
+      <form id="contact" name="contact" method="POST" onSubmit={handleSubmit}>
         <input type="hidden" name="form-name" value="contact" />
-        <input required type='text' name='Nom' id='Nom' placeholder='Nom' onChange={(e) => setNom(e.target.value)} />
-        <input required type='text' name='prenom' id="prenom" placeholder='Prenom' onChange={(e) => setPrenom(e.target.value)} />
-        <input required type='email' name='email' is="email" placeholder='Email' onChange={(e) => setEmail(e.target.value)} />
-        <input required type='tel' name='tel' id="tel" placeholder='Numéro de téléphone' onChange={(e) => setTel(e.target.value)} />
-        <input required type='text' name='sujet' id="sujet" placeholder='Sujet' onChange={(e) => setSubject(e.target.value)} />
-        <textarea name='message' id="message" placeholder='Ecrivez votre message ici..' rows={4} onChange={(e) => setMessage(e.target.value)}></textarea>
-        <button type="submit">Envoyez</button>
+        <input required type='text' name='nom' id='nom' placeholder='Nom' aria-label='Nom' />
+        <input required type='text' name='prenom' id="prenom" placeholder='Prénom' aria-label='Prénom' />
+        <input required type='email' name='email' id="email" placeholder='Email' aria-label='Email' />
+        <input required type='tel' name='tel' id="tel" placeholder='Numéro de téléphone' aria-label='Numéro de téléphone' />
+        <input required type='text' name='sujet' id="sujet" placeholder='Sujet' aria-label='Sujet' />
+        <textarea name='message' id="message" placeholder='Ecrivez votre message ici..' aria-label='Message' rows={4}></textarea>
+        <button type="submit" disabled={status === "sending"}>Envoyez</button>
+        <p className='form-status' role='status'>
+          {status === "sent" && "Votre message a bien été envoyé. Merci !"}
+          {status === "error" && "L'envoi a échoué. Veuillez réessayer plus tard."}
+        </p>
       </form>
     </div>
   )

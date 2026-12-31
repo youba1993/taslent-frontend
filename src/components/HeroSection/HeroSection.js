@@ -12,7 +12,7 @@ const HeroSection = ({ page ,cName}) => {
       <div className='hero-text'>
         <h1>{heroIn.header}</h1>
         <p>{heroIn.text}</p>
-        <Link to='/village'><button className={heroIn.btn ? "show" : ""}>{heroIn.btn}</button></Link>
+        {heroIn.btn && <Link className="show" to='/village'>{heroIn.btn}</Link>}
       </div>
       <div className="bottom-arrow"></div>
     </div>
