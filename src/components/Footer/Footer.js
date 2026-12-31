@@ -42,8 +42,8 @@ const Footer = () => {
                 <h4>Autres</h4>
                 <Link to='/clubs'>Clubs</Link>
                 <Link to='/contact'>Contacts</Link>
-                <Link to='/term'>Terms of Service</Link>
-                <Link to='/privacy'>Privacy Policy</Link>
+                <Link to='/term'>Conditions d'utilisation</Link>
+                <Link to='/privacy'>Politique de confidentialité</Link>
             </div>
         </div>
     </footer>

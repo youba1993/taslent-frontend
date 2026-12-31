@@ -8,7 +8,7 @@ const Histoire = () => {
       <h1>Présentation du Village</h1>
       <div className='h-content'>
 
-        <p>Taslent g’Illoulen est un village situé à 7 km d’Akbou et situé sur la rive ouest de la rivière Soummam au pied de la chaîne montagneuse du Djurdjura. Il s'élève à plus de 700 mètres d'altitude et est entouré des villages d'El Mechta et Ath-Sellam à l'ouest, Iamouren, Tighilt et Ath-Ammar-Ouzeggan au nord, Tazaghart à l'est et Ighram au sud. . Anciennement connu sous le nom d’Aguni n’Teslent, il tire son nom d’un arbre centenaire, le frêne (aslen, taslent), répandu sur son territoire.</p>
+        <p>Taslent g’Illoulen est un village situé à 7 km d’Akbou et situé sur la rive ouest de la rivière Soummam au pied de la chaîne montagneuse du Djurdjura. Il s'élève à 870 mètres d'altitude et est entouré des villages d'El Mechta et Ath-Sellam à l'ouest, Iamouren, Tighilt et Ath-Ammar-Ouzeggan au nord, Tazaghart à l'est et Ighram au sud. Anciennement connu sous le nom d’Aguni n’Teslent, il tire son nom d’un arbre centenaire, le frêne (aslen, taslent), répandu sur son territoire.</p>
 
         <p>Abritant 3 200 habitants et située sur des terres montagneuses peu propices à l'agriculture, Taslent tire néanmoins sa richesse de la production d'olives. En effet, l'olivier occupe la quasi-totalité de sa superficie d'environ 5 km².</p>
 
